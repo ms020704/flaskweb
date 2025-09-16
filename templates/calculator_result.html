@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>계산 결과</title>
+  </head>
+  <body>
+    <h1>계산 결과</h1>
+    {% if result is not none %}
+    <p>{{ num1 }} {{ operator }} {{ num2 }} = {{ result }}</p>
+    {% elif error_message %}
+    <p style="color: red">{{ error_message }}</p>
+    {% else %}
+    <p>계산 결과를 표시할 수 없습니다.</p>
+    {% endif %}
+    <br />
+    <a href="/calculator">다시 계산하기</a><br />
+    <a href="/">홈으로 돌아가기</a>
+  </body>
+</html>
